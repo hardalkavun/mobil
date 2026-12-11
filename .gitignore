@@ -1,0 +1,23 @@
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw dataset, APKs, and dynamic logs
+data/archives/
+data/raw_apks/
+data/dynamic_logs/
+data/dynamic_runs.db
+dinamik_analiz_sonuclari/ham_loglar
+*.apk
+*.tar.gz
+*.zip
+*.log
+
+# VM artifacts & OS noise
+*.qcow2
+*.iso
+.DS_Store
+.env

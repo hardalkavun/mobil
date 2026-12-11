@@ -1,0 +1,13 @@
+{
+  "total_runs": 168,
+  "status_counts": {
+    "SUCCESS": 111,
+    "PARTIAL": 29,
+    "FAILED": 28
+  },
+  "success_avg_boot_sec": 11.6,
+  "success_avg_wall_sec": 197.67,
+  "success_avg_cpu_pct": 8.28,
+  "success_avg_max_mem_mb": 906.24,
+  "success_peak_mem_mb": 1155.07
+}

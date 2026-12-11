@@ -1,0 +1,15 @@
+subset,model,num_features,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,benign_false_alarm_rate,benign_ovr_fpr
+Static_Only,RandomForest,76,0.75,0.71,0.7533,0.7178,0.7344,0.0,0.0625
+Static_Only,XGBoost,76,0.8,0.7933,0.82,0.7878,0.7953,0.0,0.0625
+Logcat_Only,RandomForest,19,0.3,0.2157,0.3667,0.2637,0.2385,1.0,0.125
+Logcat_Only,XGBoost,19,0.3,0.25,0.35,0.2794,0.2571,0.75,0.125
+Strace_Only,RandomForest,30,0.35,0.4,0.4333,0.3505,0.3362,0.5,0.0
+Strace_Only,XGBoost,30,0.35,0.4333,0.3733,0.3649,0.3767,0.5,0.0
+Dynamic_Only,RandomForest,53,0.45,0.5033,0.5067,0.4496,0.4523,0.5,0.0
+Dynamic_Only,XGBoost,53,0.45,0.5105,0.5067,0.448,0.4539,0.5,0.0
+Static_Plus_Logcat,RandomForest,95,0.75,0.71,0.7533,0.7178,0.7344,0.0,0.0625
+Static_Plus_Logcat,XGBoost,95,0.75,0.76,0.78,0.733,0.7363,0.0,0.0625
+Static_Plus_Strace,RandomForest,106,0.75,0.7767,0.7533,0.7111,0.7361,0.0,0.0625
+Static_Plus_Strace,XGBoost,106,0.8,0.7933,0.82,0.7878,0.7953,0.0,0.0625
+Full_Hybrid,RandomForest,129,0.75,0.7767,0.7533,0.7111,0.7361,0.0,0.0625
+Full_Hybrid,XGBoost,129,0.7,0.66,0.7133,0.6578,0.6794,0.0,0.0625

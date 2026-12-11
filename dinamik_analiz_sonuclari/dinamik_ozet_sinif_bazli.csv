@@ -1,0 +1,6 @@
+Sinif,Denenen,SUCCESS,PARTIAL,FAILED,Ort_Boot_Sn,Ort_Monkey_Olay,Ort_Logcat_Satir,Ort_Strace_Cagri,Ort_CPU_Yuzde,Ort_Max_RAM_MB,Dis_Ag_Baglantisi_Yapan,Shell_veya_Evasion_Yapan
+Benign,23,21,0,2,12.2,1219.0,392.3,16450.0,11.08,953.6,8,0
+Adware,25,22,0,3,11.67,1107.0,134.6,13044.0,10.11,864.3,4,2
+Banking,56,24,22,10,10.99,962.0,135.9,17779.0,6.23,880.4,3,3
+SMS,35,22,4,9,11.24,1130.0,112.2,14476.0,4.29,900.5,2,0
+Riskware,29,22,3,4,11.98,1227.0,791.8,18304.0,10.01,936.9,11,10

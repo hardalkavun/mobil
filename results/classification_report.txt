@@ -1,0 +1,33 @@
+Split Strategy: StratifiedGroupKFold(k=5)
+Train Samples : 91
+Test Samples  : 20
+
+--- RandomForest (Full Hybrid) ---
+Metrics: {'accuracy': 0.75, 'macro_precision': 0.7767, 'macro_recall': 0.7533, 'macro_f1': 0.7111, 'weighted_f1': 0.7361, 'benign_false_alarm_rate': 0.0, 'benign_ovr_fpr': 0.0625}
+              precision    recall  f1-score   support
+
+      Benign     0.8000    1.0000    0.8889         4
+      Adware     0.8333    0.8333    0.8333         6
+     Banking     0.7500    0.6000    0.6667         5
+         SMS     0.5000    1.0000    0.6667         2
+    Riskware     1.0000    0.3333    0.5000         3
+
+    accuracy                         0.7500        20
+   macro avg     0.7767    0.7533    0.7111        20
+weighted avg     0.7975    0.7500    0.7361        20
+
+
+--- XGBoost (Full Hybrid) ---
+Metrics: {'accuracy': 0.7, 'macro_precision': 0.66, 'macro_recall': 0.7133, 'macro_f1': 0.6578, 'weighted_f1': 0.6794, 'benign_false_alarm_rate': 0.0, 'benign_ovr_fpr': 0.0625}
+              precision    recall  f1-score   support
+
+      Benign     0.8000    1.0000    0.8889         4
+      Adware     0.8333    0.8333    0.8333         6
+     Banking     0.6667    0.4000    0.5000         5
+         SMS     0.5000    1.0000    0.6667         2
+    Riskware     0.5000    0.3333    0.4000         3
+
+    accuracy                         0.7000        20
+   macro avg     0.6600    0.7133    0.6578        20
+weighted avg     0.7017    0.7000    0.6794        20
+
